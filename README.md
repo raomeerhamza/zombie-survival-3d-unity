@@ -44,6 +44,13 @@ A first-person zombie survival shooter built with **Unity** — survive wave aft
 - **Left Click** — Shoot
 - **R** — Reload
 
+## 🚀 Future Improvements
+
+- More zombie types (fast runner, tank)
+- New weapons (shotgun, rifle)
+- Score system & leaderboard
+- Day/night cycle in the arena
+
 ## 👨‍💻 Author
 
 **Rao Meer Hamza** — BS Software Engineering, Riphah International University, Sahiwal
